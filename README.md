@@ -1,0 +1,2 @@
+# FolderCreator
+Folder Creator Pro is a beautifully designed Windows application that automatically creates folders from an Excel or CSV file. It features a modern acrylic (blur-glass) borderless UI, inspired by Windows 11 design aesthetics — smooth animations, rounded cards, frosted panels, and custom controls.  This tool is ideal for businesses, merchandisers, warehouse managers, designers, and anyone who works with Excel-based folder generation.
